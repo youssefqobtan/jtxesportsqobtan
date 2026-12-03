@@ -1,0 +1,8 @@
+{
+  "name": "Remix JTx ESPORTS",
+  "description": "Official PUBG Mobile Esports Organization \u0026 Competitive Clan Recruitment Portal — JTx ESPORTS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
